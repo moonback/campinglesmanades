@@ -1,0 +1,4 @@
+import {Waves,Utensils,Baby,CircleDot,TreePine,Caravan} from "lucide-react";
+const icons=[Waves,Utensils,Baby,CircleDot,TreePine,Caravan];
+const items=[["Espace aquatique","Trois piscines annoncées, dont une chauffée, avec toboggans et transats."],["Bar & restaurant","Un lieu de convivialité annoncé ouvert à partir du mois de mai."],["Aire de jeux","Un espace de jeux en accès libre pour les enfants."],["Pétanque","Un terrain en accès libre pour partager un moment ensemble."],["Cadre naturel","Un point de départ pour découvrir la Camargue et la Provence."],["Aire camping-car","Une aire de service autonome annoncée ouverte 24h/24 et 7j/7."]];
+export function FeatureGrid(){return <div className="feature-grid">{items.map(([title,text],i)=>{const Icon=icons[i];return <article className="feature-card" key={title}><span className="feature-icon"><Icon size={22}/></span><h3>{title}</h3><p>{text}</p></article>})}</div>}

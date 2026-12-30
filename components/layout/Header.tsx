@@ -1,0 +1,7 @@
+"use client";
+import Link from "next/link";
+import {useState} from "react";
+import {Menu,X,ArrowUpRight} from "lucide-react";
+import {navItems} from "@/lib/content";
+import {SITE} from "@/lib/site";
+export function Header(){const[open,setOpen]=useState(false);return <header className="site-header"><div className="topline"><span>ARLES · CAMARGUE · PROVENCE</span><span>{SITE.season}</span></div><div className="nav-wrap"><Link href="/" className="brand" aria-label="Camping Les Manades, accueil"><span className="brand-mark">LM</span><span className="brand-copy"><strong>LES MANADES</strong><small>CAMPING · ARLES</small></span></Link><nav className="desktop-nav" aria-label="Navigation principale">{navItems.map(x=><Link key={x.href} href={x.href}>{x.label}</Link>)}</nav><Link className="button button-dark nav-book" href="/reservation">Réserver <ArrowUpRight size={16}/></Link><button className="menu-toggle" onClick={()=>setOpen(v=>!v)} aria-expanded={open} aria-label={open?"Fermer le menu":"Ouvrir le menu"}>{open?<X/>:<Menu/>}</button></div>{open&&<nav className="mobile-nav" aria-label="Navigation mobile">{navItems.map(x=><Link key={x.href} href={x.href} onClick={()=>setOpen(false)}>{x.label}</Link>)}<Link href="/reservation" onClick={()=>setOpen(false)} className="button button-dark">Réserver en ligne <ArrowUpRight size={16}/></Link><a href={`tel:${SITE.phone}`}>{SITE.phoneDisplay}</a></nav>}</header>}
