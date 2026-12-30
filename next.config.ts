@@ -1,1 +1,1 @@
-import type {NextConfig} from "next";const nextConfig:NextConfig={poweredByHeader:false,compress:true,images:{remotePatterns:[{protocol:"https",hostname:"images.unsplash.com"}]}};export default nextConfig;
+import type {NextConfig} from "next";const nextConfig:NextConfig={poweredByHeader:false,compress:true,images:{remotePatterns:[{protocol:"https",hostname:"images.unsplash.com"},{protocol:"https",hostname:"commons.wikimedia.org"},{protocol:"https",hostname:"upload.wikimedia.org"}]}};export default nextConfig;
