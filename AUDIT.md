@@ -19,6 +19,7 @@ Site visité : https://campinglesmanades.com/ — dépôt initial vide.
 - **Mentions légales** : SAS, SIRET 80325669200051, adresse, téléphone, email, hébergeur Hostinger, propriété intellectuelle, RGPD, cookies et liens tiers.
 - **Devenir propriétaire** : offre mobil-home, budgets indicatifs 40–50 k€ (2 chambres) et 55–80 k€ (3 chambres), sous-location sous conditions, formulaire.
 - **Balades à vélo** : six itinéraires, distances, durées, difficultés, étapes, conseils et liens Google Maps.
+- **Horaires de bus** : page dédiée à la ligne Agglo 30, arrêt La Bienheureuse devant le camping, desserte scolaire et horaires d’été ; les tableaux d’été actuellement publiés concernent 2026 et doivent être actualisés pour 2027.
 
 ## Navigation et parcours
 
@@ -30,12 +31,12 @@ Le rendu mobile est présent dans la navigation indexée mais les interactions t
 
 | Sujet | Informations observées | Traitement |
 |---|---|---|
-| Frais de dossier | FAQ 2027 : 15 € ; Tarifs 2027 : 5 € | Ne pas trancher sans le gestionnaire. |
+| Frais de dossier | FAQ 2027 : 15 € ; Tarifs 2027 : 5 € | Contradiction confirmée dans les pages en ligne ; demander arbitrage. |
 | Prestige | Prix d'appel 650/700 € selon les pages ; grille 2027 : 750/900/1 200 € selon saison ; capacité/configuration variable | Confirmer gamme, nombre de chambres et tarifs. |
 | Emplacements | Dès 15 € sur FAQ/hébergements ; accueil à 25 € ; grille 2027 : 25/25/35 € pour 2 personnes | Confirmer la grille. |
 | Saison | Saison 2027 : 1 avril–31 octobre ; basse saison FAQ 27 septembre–31 mars | Vérifier les dates et périodes tarifaires. |
 | Arrivée/départ | Version 2027 : arrivée 15h, locatifs départ 10h, emplacements départ 12h ; anciennes pages différentes | Retenir les données 2027, à valider. |
-| Paiement | Acompte 30 %, solde un mois avant ; FAQ cite espèces, carte en ligne, ANCV | Confirmer formats ANCV et modalités. |
+| Paiement | CGV : acompte 30 % exclusivement en ligne ; solde en ligne ou à l’accueil par carte ou espèces ; FAQ et badge mentionnent ANCV | Faire confirmer l’acceptation effective des ANCV, car la CGV détaillée ne la cite pas. |
 | Animaux | 10 kg max., un par emplacement, laisse et carnet vaccinal selon tarifs 2027 | Clarifier pour les locatifs. |
 | Avis | Note 4,7/5 et 125 avis affichés, témoignages datés 2026 | Ne pas figer sans flux ou autorisation. |
 | Aire de service | Eau 3 €/10 min, vidange gratuite, électricité 3 €/30 min | Vérifier les prix sur la borne. |
@@ -45,4 +46,4 @@ Le rendu mobile est présent dans la navigation indexée mais les interactions t
 
 Le site présente des photos réelles du camping (piscines, bar, accueil, hébergements, emplacements, aire de service) et de la région. La galerie annonce 41 médias. Les mentions légales déclarent ces contenus protégés et leur reproduction interdite sans autorisation écrite. Le dépôt ne contenait aucun média : les photos, le logo et le plan ne sont pas copiés. Les visuels temporaires du nouveau site sont des illustrations de destination, explicitement non présentées comme des photos du camping.
 
-Conserver des pages et URLs distinctes pour le camping à Arles, hébergements, emplacements, aire camping-car, tarifs, FAQ et région. Prévoir H1 unique, métadonnées uniques, canonical, Open Graph, sitemap, robots, données structurées Campground, maillage interne, alt, contrastes, focus, formulaires accessibles et tableaux tarifaires scrollables. Le site externe de réservation doit rester la source de vérité pour disponibilités et paiement.
+Conserver des pages et URLs distinctes pour le camping à Arles, hébergements, emplacements, aire camping-car, tarifs, FAQ et région. Prévoir H1 unique, métadonnées uniques, canonical, Open Graph, sitemap, robots, données structurées Campground, maillage interne, alt, contrastes, focus, formulaires accessibles et tableaux tarifaires scrollables. Le site externe de réservation doit rester la source de vérité pour disponibilités et paiement. La page tarifs consultée confirme les prix hebdomadaires et les tarifs de nuit hors saison/moyenne saison : Confort 450/550 € par semaine (150 €/nuit), Premium 550/650 € (180 €/nuit), Prestige 750/900 € (200 €/nuit), Famille 700/800 € ; haute saison respectivement 850, 950, 1 200 et 1 200 € par semaine. Emplacements : 25 €/nuit basse et moyenne saison, 35 €/nuit haute saison ; personne supplémentaire 10 €/nuit. Tarifs Féria : 180/200/300 € par nuit Confort/Premium/Prestige. Les dates d’été du bus en ligne sont celles de 2026 et ne doivent pas être recopiées pour 2027.
