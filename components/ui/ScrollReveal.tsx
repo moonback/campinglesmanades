@@ -6,6 +6,7 @@ export function ScrollReveal({children,className="",delay=0}:{children:ReactNode
  useEffect(()=>{
   const node=ref.current;
   if(!node)return;
+  node.classList.add("reveal-ready");
   if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){node.classList.add("is-visible");return;}
   const observer=new IntersectionObserver(([entry])=>{
    if(entry.isIntersecting){node.classList.add("is-visible");observer.unobserve(node);}
