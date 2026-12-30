@@ -1,7 +1,7 @@
 "use client";
-import {useEffect,useRef} from "react";
+import {useEffect,useRef,type ReactNode,type CSSProperties} from "react";
 
-export function ScrollReveal({children,className="",delay=0}:{children:React.ReactNode;className?:string;delay?:number}){
+export function ScrollReveal({children,className="",delay=0}:{children:ReactNode;className?:string;delay?:number}){
  const ref=useRef<HTMLDivElement>(null);
  useEffect(()=>{
   const node=ref.current;
@@ -13,5 +13,5 @@ export function ScrollReveal({children,className="",delay=0}:{children:React.Rea
   observer.observe(node);
   return()=>observer.disconnect();
  },[]);
- return <div ref={ref} className={`scroll-reveal ${className}`} style={{"--reveal-delay":`${delay}ms`} as React.CSSProperties}>{children}</div>;
+ return <div ref={ref} className={`scroll-reveal ${className}`} style={{"--reveal-delay":`${delay}ms`} as CSSProperties}>{children}</div>;
 }
