@@ -1,2 +1,0 @@
-import {ArrowDown} from "lucide-react";
-export function PageHero({eyebrow,title,intro,image}:{eyebrow:string;title:string;intro:string;image?:string}){return <section className={`page-hero ${image?"page-hero-image":""}`} style={image?{backgroundImage:`linear-gradient(90deg,rgba(17,42,34,.82),rgba(17,42,34,.2)),url(${image})`}:undefined}><div className="page-hero-inner"><span className="eyebrow eyebrow-light">{eyebrow}</span><h1>{title}</h1><p>{intro}</p><a className="hero-scroll" href="#contenu">Découvrir <ArrowDown size={16}/></a></div></section>}

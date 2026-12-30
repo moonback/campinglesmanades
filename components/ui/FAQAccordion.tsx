@@ -1,5 +1,0 @@
-"use client";
-import {useMemo,useState} from "react";
-import {ChevronDown} from "lucide-react";
-import {faqItems} from "@/lib/content";
-export function FAQAccordion(){const cats=["Tout",...Array.from(new Set(faqItems.map(x=>x.category)))];const[cat,setCat]=useState("Tout");const[active,setActive]=useState<number|null>(0);const filtered=useMemo(()=>faqItems.map((item,index)=>({...item,index})).filter(x=>cat==="Tout"||x.category===cat),[cat]);return <div className="faq-layout"><div className="faq-filters" role="group" aria-label="Filtrer les questions">{cats.map(c=><button key={c} className={cat===c?"filter-chip active":"filter-chip"} onClick={()=>{setCat(c);setActive(null)}}>{c}</button>)}</div><div className="faq-list">{filtered.map(item=><article className={active===item.index?"faq-item expanded":"faq-item"} key={item.question}><button className="faq-question" aria-expanded={active===item.index} onClick={()=>setActive(active===item.index?null:item.index)}><span><small>{item.category}</small>{item.question}</span><ChevronDown size={19}/></button>{active===item.index&&<div className="faq-answer"><p>{item.answer}</p></div>}</article>)}</div></div>}

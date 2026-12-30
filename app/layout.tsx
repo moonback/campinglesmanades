@@ -1,0 +1,7 @@
+import type {Metadata} from "next";
+import "./globals.css";
+import {Header} from "@/components/layout/Header";
+import {Footer} from "@/components/layout/Footer";
+import {SITE} from "@/lib/site";
+export const metadata:Metadata={metadataBase:new URL(SITE.url),title:{default:"Camping Les Manades · Arles, Camargue",template:"%s · Camping Les Manades"},description:"Découvrez le Camping Les Manades, camping 3 étoiles à Arles en Camargue : mobil-homes, emplacements, espace aquatique et réservation en ligne.",openGraph:{type:"website",locale:"fr_FR",siteName:SITE.name,title:"Camping Les Manades · Arles, Camargue",description:"Un séjour au rythme de la Camargue, entre nature provençale et moments partagés."},robots:{index:true,follow:true}};
+export default function RootLayout({children}:{children:React.ReactNode}){const jsonLd={"@context":"https://schema.org","@type":"Campground","name":SITE.name,"url":SITE.url,"telephone":SITE.phone,"email":SITE.email,"address":{"@type":"PostalAddress","streetAddress":"4585 Route de la Crau","postalCode":"13280","addressLocality":"Arles","addressCountry":"FR"},"starRating":{"@type":"Rating","ratingValue":"3","bestRating":"5"}};return <html lang="fr"><body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(jsonLd)}}/><a className="skip-link" href="#main">Aller au contenu</a><Header/><main id="main">{children}</main><Footer/></body></html>}
