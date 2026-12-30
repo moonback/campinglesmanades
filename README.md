@@ -1,9 +1,9 @@
 # Camping Les Manades — refonte
 
-Site vitrine responsive construit avec Next.js App Router, TypeScript, Tailwind CSS v4 et Lucide React.
+Site vitrine responsive construit avec Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4 et Lucide React.
 
 ## Installation
-Node.js 20.9+ et npm :
+Node.js 20.9+ (Node 22 recommandé) et npm :
 ```bash
 npm install
 cp .env.example .env.local
@@ -17,6 +17,8 @@ Ouvrir http://localhost:3000.
 - `npm run start` : serveur production.
 - `npm run lint` : ESLint.
 - `npm run typecheck` : TypeScript.
+
+Le workflow GitHub Actions exécute lint, vérification TypeScript et build de production à chaque push sur `main` et sur les pull requests.
 
 ## Formulaire
 L'API `POST /api/contact` utilise Resend. Configurer `RESEND_API_KEY`, `CONTACT_EMAIL` et `CONTACT_FROM_EMAIL` dans .env.local. L'expéditeur doit être vérifié dans Resend. Sans configuration, le formulaire affiche une erreur explicite et propose l'adresse email du camping.
